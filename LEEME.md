@@ -71,3 +71,8 @@ Respaldo: Más → Exportar abre el menú Compartir para enviarte el respaldo (W
 - Exportar ahora comparte un ARCHIVO .json (sin límite de tamaño). Guárdalo en Drive, correo o envíalo por WhatsApp como documento.
 - "Seleccionar archivo" en Importar ya funciona dentro de la APK.
 - Importar acepta texto copiado de WhatsApp en varias partes (con fecha y nombre) y avisa si el respaldo está cortado. Los entrenamientos actuales se conservan (se combinan).
+
+## v1.8.2
+- Última carga visible: en Hoy y en Rutina cada ejercicio muestra "📋 Última: 40 kg × 10/10/9 · 22 nov".
+- En el entrenamiento: "Última vez (fecha)", peso precargado y las reps anteriores como guía en cada serie.
+- Reconoce el ejercicio aunque le cambies mayúsculas, tildes o prefijos como "A1.".
